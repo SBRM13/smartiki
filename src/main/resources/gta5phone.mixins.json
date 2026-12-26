@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.gta5phone.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ExplosionMixin"
+  ],
+  "client": [
+    "MinecraftClientMixin",
+    "GameRendererMixin",
+    "MusicTrackerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
